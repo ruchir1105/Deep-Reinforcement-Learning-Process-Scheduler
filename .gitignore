@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch Checkpoints and Saved Models
+*.pt
+*.pth
+checkpoints/
+saved_models/
+checkpoints_single_head/
+saved_models_single_head/
+Single_Head Saved_models/
+
+# Datasets
+*.parquet
+Dataset Google/
+
+# Databases
+*.sqlite
+*.db
+
+# Virtual environments
+venv/
+env/
+.env
+
+# IDEs
+.vscode/
+.idea/
